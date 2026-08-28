@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e4e2e2;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* Tabela */
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* Nome da tabela */
+caption {
+    caption-side: top;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+/* Células */
+th,
+td {
+    border: 2px solid #333;
+    padding: 15px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Cabeçalho */
+th {
+    background-color: hsl(183, 90%, 8%);
+    color: white;
+}
+
+/* Horários */
+.horario {
+    background-color: #d4d4d4;
+    font-weight: bold;
+}
+
+/* Matemática */
+.matematica {
+    background-color: #ffbcbc;
+}
+
+/* Português */
+.portugues {
+    background-color: #a5cdf8;
+}
+
+/* História */
+.historia {
+    background-color: #fff19f;
+}
+
+/* Geografia */
+.geografia {
+    background-color: #da84fc;
+}
+
+/* Ciências */
+.ciencias {
+    background-color: #adf7bf;
+}
+
+/* Inglês */
+.ingles {
+    background-color: #cff7fa;
+}
+
+/* Intervalo */
+.intervalo {
+    background-color: #f9cb9c;
+    font-weight: bold;
+}
